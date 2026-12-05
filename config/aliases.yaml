@@ -1,0 +1,6 @@
+# Seed alias table for P5a. Longest alias wins; bare "hdfc" is intentionally absent.
+hdfc_large_cap: [large cap, large-cap, largecap, bluechip, blue chip]
+hdfc_flexi_cap: [flexi cap, flexi-cap, flexicap, equity fund, flexi]
+hdfc_elss: [elss, tax saver, tax-saver, tax saving, elss tax saver]
+hdfc_mid_cap: [mid cap, mid-cap, midcap, mid cap opportunities]
+hdfc_amc: [amc, fund house, hdfc mutual fund, hdfc mf]

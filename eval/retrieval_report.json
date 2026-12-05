@@ -1,0 +1,666 @@
+{
+  "collection": "hdfc_mf_v1",
+  "collection_count": 43,
+  "elapsed_s": 57.495,
+  "generated_at": "2026-12-05T02:22:55.410072+00:00",
+  "items": [
+    {
+      "expected": {
+        "fund_slug": "hdfc_large_cap",
+        "sections": [
+          "expense_ratio"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.9478949904441833,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_large_cap::expense_ratio::0"
+        ]
+      },
+      "id": "R01",
+      "question_hash": "sha256:19539723b8864b6b8d4d096e13dc978d27d5e1549c33f1c5fe2497b3da371e7d",
+      "routed_sections": [
+        "expense_ratio"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.9152237772941589,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_large_cap::expense_ratio::0",
+          "hdfc_mid_cap::expense_ratio::0",
+          "hdfc_flexi_cap::expense_ratio::0",
+          "hdfc_elss::expense_ratio::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_elss",
+        "sections": [
+          "expense_ratio"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.9227302074432373,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_elss::expense_ratio::0"
+        ]
+      },
+      "id": "R02",
+      "question_hash": "sha256:b854b51d06704bbdca5885d39a8111c3128fe788c8b23c6fd20a08750b4db4de",
+      "routed_sections": [
+        "expense_ratio"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.8190354704856873,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_elss::expense_ratio::0",
+          "hdfc_mid_cap::expense_ratio::0",
+          "hdfc_large_cap::expense_ratio::0",
+          "hdfc_flexi_cap::expense_ratio::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_elss",
+        "sections": [
+          "min_investment"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.8666770458221436,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_elss::min_investment::0"
+        ]
+      },
+      "id": "R03",
+      "question_hash": "sha256:511defe1c419ea0b66c43308b38e89039be63a5d0b0f438a192c1ab48e093faa",
+      "routed_sections": [
+        "min_investment"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.7309730052947998,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_elss::min_investment::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_large_cap",
+        "sections": [
+          "min_investment"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.827552318572998,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_large_cap::min_investment::0"
+        ]
+      },
+      "id": "R04",
+      "question_hash": "sha256:dfb1efa066d4eab0bb51ed7baf3a753060bec42d53161fbfd97c57ca3d95d9dd",
+      "routed_sections": [
+        "min_investment"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.74831223487854,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_large_cap::min_investment::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_elss",
+        "sections": [
+          "lock_in"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.9092559218406677,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_elss::lock_in::0"
+        ]
+      },
+      "id": "R05",
+      "question_hash": "sha256:095d3064962939f97512422a98481f22b77708db70cec71f8e267300be9cae85",
+      "routed_sections": [
+        "lock_in"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.6097975969314575,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_elss::lock_in::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_mid_cap",
+        "sections": [
+          "exit_load"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.7727126479148865,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_mid_cap::exit_load::0"
+        ]
+      },
+      "id": "R06",
+      "question_hash": "sha256:59d68c45e1121209174c92349b8b1b60f97aa70dc24b23efda854997eb6deb6f",
+      "routed_sections": [
+        "exit_load"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.7480992078781128,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_mid_cap::exit_load::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_flexi_cap",
+        "sections": [
+          "benchmark"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.8453805446624756,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_flexi_cap::benchmark::0"
+        ]
+      },
+      "id": "R07",
+      "question_hash": "sha256:226d4d5c205595129476f9b6bc9bb55ea77bfa77fd03d47a029716209d55b78c",
+      "routed_sections": [
+        "benchmark"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.6890239715576172,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_flexi_cap::benchmark::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_mid_cap",
+        "sections": [
+          "risk"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.9065942764282227,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_mid_cap::risk::0"
+        ]
+      },
+      "id": "R08",
+      "question_hash": "sha256:3a2b85f9bec71674b8b4f31633adab01460ba88e766b7b296b1a55589184e1a4",
+      "routed_sections": [
+        "risk"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.8658802509307861,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_mid_cap::risk::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_large_cap",
+        "sections": [
+          "managers"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.8784952163696289,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_large_cap::managers::0"
+        ]
+      },
+      "id": "R09",
+      "question_hash": "sha256:a0d6b445c53739af0d5a9f4ec08c839e8ca1bd0d60f1c9311ff327c87a1f0cb0",
+      "routed_sections": [
+        "managers"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.842376708984375,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_large_cap::managers::0",
+          "hdfc_mid_cap::managers::0",
+          "hdfc_flexi_cap::managers::0",
+          "hdfc_elss::managers::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_amc",
+        "sections": [
+          "amc_profile"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.7038724422454834,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_amc::amc_profile::0"
+        ]
+      },
+      "id": "R10",
+      "question_hash": "sha256:995b357e013434271627b833ba50588c1dc00f19cb7b0266eeadc3da6aa28ac8",
+      "routed_sections": [
+        "amc_profile"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.7038724422454834,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_amc::amc_profile::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_elss",
+        "sections": [
+          "overview",
+          "fund_house"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.7587084770202637,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_elss::overview::0"
+        ]
+      },
+      "id": "R11",
+      "question_hash": "sha256:ab6ef3e18b0e309ded55e6b8e95fde4f18da36c302d3e8b2e5551bba1b1e5c63",
+      "routed_sections": [
+        "overview"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.7054608464241028,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_elss::overview::0",
+          "hdfc_mid_cap::overview::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_flexi_cap",
+        "sections": [
+          "objective"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.8796236515045166,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_flexi_cap::objective::0"
+        ]
+      },
+      "id": "R12",
+      "question_hash": "sha256:35474609f27a259c10025571f69ee0fb043f3be775acb855a39ab199c222c745",
+      "routed_sections": [
+        "objective"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.7954329252243042,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_flexi_cap::objective::0",
+          "hdfc_large_cap::objective::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_mid_cap",
+        "sections": [
+          "fund_house"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.7541971206665039,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_mid_cap::fund_house::0"
+        ]
+      },
+      "id": "R13",
+      "question_hash": "sha256:9cc1a8c1c425005aeca52af3b109c8332919e59d79aaeda936774e905d935e68",
+      "routed_sections": [
+        "fund_house"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.7091376781463623,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_mid_cap::fund_house::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_flexi_cap",
+        "sections": [
+          "exit_load"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.744646430015564,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_flexi_cap::exit_load::0"
+        ]
+      },
+      "id": "R14",
+      "question_hash": "sha256:aff5ed4a4312bb7056a76dadb7e763ef0a45adaae9b5affed49cd2a7b7420b32",
+      "routed_sections": [
+        "exit_load"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.6023029088973999,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_flexi_cap::exit_load::0"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "fund_slug": "hdfc_amc",
+        "sections": [
+          "scheme_list"
+        ]
+      },
+      "filtered": {
+        "best_expected_score": 0.7560425400733948,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_amc::scheme_list::3"
+        ]
+      },
+      "id": "R15",
+      "question_hash": "sha256:e944b08e953f48cfddf378fc258e812b0848d32db66700def22f755a064efa5f",
+      "routed_sections": [
+        "scheme_list"
+      ],
+      "routing_hit": true,
+      "unfiltered": {
+        "best_expected_score": 0.7560425400733948,
+        "rank": 1,
+        "recall_at_1": true,
+        "recall_at_4": true,
+        "survivors": [
+          "hdfc_amc::scheme_list::3"
+        ]
+      }
+    }
+  ],
+  "keep": 4,
+  "latency_ms": {
+    "cold": {
+      "max": 167.1840000199154,
+      "p50": 88.24430004460737,
+      "p95": 167.1840000199154
+    },
+    "warm": {
+      "max": 23.838200024329126,
+      "p50": 17.234699975233525,
+      "p95": 21.21659996919334
+    },
+    "warm_runs": 20
+  },
+  "metrics": {
+    "filtered": {
+      "mrr": 1.0,
+      "n": 15,
+      "recall_at_1": 1.0,
+      "recall_at_4": 1.0,
+      "routing_accuracy": 1.0
+    },
+    "unfiltered": {
+      "mrr": 1.0,
+      "n": 15,
+      "recall_at_1": 1.0,
+      "recall_at_4": 1.0,
+      "routing_accuracy": 1.0
+    }
+  },
+  "mode": "retrieval-only",
+  "negatives": [
+    {
+      "candidates": 0,
+      "guard": "other_fund_house",
+      "id": "N01",
+      "passed": true,
+      "question_hash": "sha256:2bdd2d1184390cef29d28b26103ab0589a66fcad674bf74665be609057777555",
+      "reason": "no_hits",
+      "survivors": []
+    },
+    {
+      "candidates": 0,
+      "guard": "other_fund_house",
+      "id": "N02",
+      "passed": true,
+      "question_hash": "sha256:fa382a1048cc7a86005e9eade57b1a0a0645ac58e673eb5f82486a2e59b49119",
+      "reason": "no_hits",
+      "survivors": []
+    },
+    {
+      "candidates": 0,
+      "guard": "uncovered_category",
+      "id": "N03",
+      "passed": true,
+      "question_hash": "sha256:fcca42fc60c540139f30b219e9bd93a64ba00aab95241fc475b1576c4a3122bb",
+      "reason": "no_hits",
+      "survivors": []
+    }
+  ],
+  "negatives_passed": 3,
+  "negatives_total": 3,
+  "threshold": 0.3,
+  "threshold_source": "RETRIEVAL_MIN_SCORE",
+  "threshold_sweep": [
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.2,
+      "unfiltered_recall_at_4": 1.0
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.25,
+      "unfiltered_recall_at_4": 1.0
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.3,
+      "unfiltered_recall_at_4": 1.0
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.35,
+      "unfiltered_recall_at_4": 1.0
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.4,
+      "unfiltered_recall_at_4": 1.0
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.45,
+      "unfiltered_recall_at_4": 1.0
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.5,
+      "unfiltered_recall_at_4": 1.0
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.55,
+      "unfiltered_recall_at_4": 1.0
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.6,
+      "unfiltered_recall_at_4": 1.0
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.65,
+      "unfiltered_recall_at_4": 0.8666666666666667
+    },
+    {
+      "filtered_mrr": 1.0,
+      "filtered_recall_at_1": 1.0,
+      "filtered_recall_at_4": 1.0,
+      "negatives_passed": 3,
+      "negatives_total": 3,
+      "threshold": 0.7,
+      "unfiltered_recall_at_4": 0.8
+    }
+  ],
+  "top_k": 8
+}

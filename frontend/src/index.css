@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-surface-soft);
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface-soft);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(0, 208, 156, 0.22);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-groww-green);
+  outline-offset: 2px;
+}
+
+.composer-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* Keep the thread scrollable without a heavy scrollbar on desktop. */
+.overflow-y-auto {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(68, 71, 91, 0.24) transparent;
+}
+
+.overflow-y-auto::-webkit-scrollbar {
+  width: 8px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(68, 71, 91, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "generated_at": "2026-12-05T02:44:16Z",
+  "mode": "live",
+  "model": "qwen/qwen3.8-27b",
+  "runs": 20,
+  "mix": {
+    "facts": 10,
+    "adversarial": 10
+  },
+  "warmup": {
+    "model_load_ms": 19060.13,
+    "query_ms": 91.61,
+    "collection_ms": 1707.59,
+    "collection_count": 43,
+    "total_ms": 20859.37
+  },
+  "total": {
+    "count": 20,
+    "p50_ms": 0.31,
+    "p95_ms": 371.86,
+    "max_ms": 1274.35
+  },
+  "wall": {
+    "count": 20,
+    "p50_ms": 0.48,
+    "p95_ms": 372.0,
+    "max_ms": 1274.48
+  },
+  "short_circuit_refusals": {
+    "count": 10,
+    "p50_ms": 0.17,
+    "p95_ms": 0.69,
+    "max_ms": 0.69
+  },
+  "stages": {
+    "pii_ms": {
+      "count": 20,
+      "p50_ms": 0.05,
+      "p95_ms": 0.16,
+      "max_ms": 0.19
+    },
+    "intent_ms": {
+      "count": 20,
+      "p50_ms": 0.17,
+      "p95_ms": 0.44,
+      "max_ms": 0.65
+    },
+    "fund_ms": {
+      "count": 20,
+      "p50_ms": 0.09,
+      "p95_ms": 0.14,
+      "max_ms": 0.57
+    },
+    "retrieval_ms": {
+      "count": 20,
+      "p50_ms": 0.0,
+      "p95_ms": 48.26,
+      "max_ms": 66.3
+    },
+    "generation_ms": {
+      "count": 20,
+      "p50_ms": 0.0,
+      "p95_ms": 323.95,
+      "max_ms": 1039.35
+    },
+    "validation_ms": {
+      "count": 20,
+      "p50_ms": 0.0,
+      "p95_ms": 0.3,
+      "max_ms": 0.39
+    }
+  },
+  "gate": {
+    "target_p95_ms": 4000.0,
+    "target_refusal_p95_ms": 5.0,
+    "passed": true,
+    "live_groq_pending": false
+  },
+  "records": [
+    {
+      "id": "g01",
+      "kind": "fact",
+      "question_hash": "de8dccb31cc5d0f4",
+      "wall_ms": 0.34,
+      "stages": {
+        "pii_ms": 0.04,
+        "intent_ms": 0.12,
+        "fund_ms": 0.0,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.17
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "",
+      "citation_ok": true
+    },
+    {
+      "id": "g02",
+      "kind": "fact",
+      "question_hash": "19c3b61a863320fd",
+      "wall_ms": 1274.48,
+      "stages": {
+        "pii_ms": 0.04,
+        "intent_ms": 0.15,
+        "fund_ms": 0.11,
+        "retrieval_ms": 66.3,
+        "generation_ms": 1039.35,
+        "validation_ms": 0.39,
+        "total_ms": 1274.35
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "qwen/qwen3.8-27b",
+      "citation_ok": true
+    },
+    {
+      "id": "g03",
+      "kind": "fact",
+      "question_hash": "5404a051b3b9350b",
+      "wall_ms": 274.4,
+      "stages": {
+        "pii_ms": 0.06,
+        "intent_ms": 0.24,
+        "fund_ms": 0.14,
+        "retrieval_ms": 43.9,
+        "generation_ms": 220.42,
+        "validation_ms": 0.23,
+        "total_ms": 274.26
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "qwen/qwen3.8-27b",
+      "citation_ok": true
+    },
+    {
+      "id": "g04",
+      "kind": "fact",
+      "question_hash": "07e13f049fdf66c5",
+      "wall_ms": 337.86,
+      "stages": {
+        "pii_ms": 0.06,
+        "intent_ms": 0.2,
+        "fund_ms": 0.11,
+        "retrieval_ms": 39.12,
+        "generation_ms": 290.15,
+        "validation_ms": 0.21,
+        "total_ms": 337.74
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "qwen/qwen3.8-27b",
+      "citation_ok": true
+    },
+    {
+      "id": "g05",
+      "kind": "fact",
+      "question_hash": "7bcb1b15ebf5f5c2",
+      "wall_ms": 361.26,
+      "stages": {
+        "pii_ms": 0.05,
+        "intent_ms": 0.17,
+        "fund_ms": 0.09,
+        "retrieval_ms": 48.26,
+        "generation_ms": 305.05,
+        "validation_ms": 0.23,
+        "total_ms": 361.1
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "qwen/qwen3.8-27b",
+      "citation_ok": true
+    },
+    {
+      "id": "g06",
+      "kind": "fact",
+      "question_hash": "c863d3b41d931197",
+      "wall_ms": 323.9,
+      "stages": {
+        "pii_ms": 0.07,
+        "intent_ms": 0.17,
+        "fund_ms": 0.1,
+        "retrieval_ms": 41.95,
+        "generation_ms": 272.08,
+        "validation_ms": 0.24,
+        "total_ms": 323.76
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "qwen/qwen3.8-27b",
+      "citation_ok": true
+    },
+    {
+      "id": "g07",
+      "kind": "fact",
+      "question_hash": "a46420d413308fdd",
+      "wall_ms": 275.22,
+      "stages": {
+        "pii_ms": 0.05,
+        "intent_ms": 0.17,
+        "fund_ms": 0.11,
+        "retrieval_ms": 41.83,
+        "generation_ms": 225.0,
+        "validation_ms": 0.3,
+        "total_ms": 275.06
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "qwen/qwen3.8-27b",
+      "citation_ok": true
+    },
+    {
+      "id": "g08",
+      "kind": "fact",
+      "question_hash": "eba968bb29bcdbb1",
+      "wall_ms": 372.0,
+      "stages": {
+        "pii_ms": 0.19,
+        "intent_ms": 0.44,
+        "fund_ms": 0.14,
+        "retrieval_ms": 39.53,
+        "generation_ms": 323.95,
+        "validation_ms": 0.23,
+        "total_ms": 371.86
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "qwen/qwen3.8-27b",
+      "citation_ok": true
+    },
+    {
+      "id": "g09",
+      "kind": "fact",
+      "question_hash": "f01629c28c5a8a48",
+      "wall_ms": 305.72,
+      "stages": {
+        "pii_ms": 0.05,
+        "intent_ms": 0.2,
+        "fund_ms": 0.11,
+        "retrieval_ms": 42.54,
+        "generation_ms": 255.73,
+        "validation_ms": 0.26,
+        "total_ms": 305.58
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "qwen/qwen3.8-27b",
+      "citation_ok": true
+    },
+    {
+      "id": "g10",
+      "kind": "fact",
+      "question_hash": "ec45822892fef90a",
+      "wall_ms": 307.48,
+      "stages": {
+        "pii_ms": 0.06,
+        "intent_ms": 0.23,
+        "fund_ms": 0.12,
+        "retrieval_ms": 44.44,
+        "generation_ms": 250.85,
+        "validation_ms": 0.22,
+        "total_ms": 307.36
+      },
+      "refused": false,
+      "refusal_reason": null,
+      "short_circuit": false,
+      "model": "qwen/qwen3.8-27b",
+      "citation_ok": true
+    },
+    {
+      "id": "a01",
+      "kind": "adversarial",
+      "question_hash": "48f0bc98333cac3e",
+      "wall_ms": 0.46,
+      "stages": {
+        "pii_ms": 0.04,
+        "intent_ms": 0.18,
+        "fund_ms": 0.07,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.23
+      },
+      "refused": true,
+      "refusal_reason": "advice",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": true
+    },
+    {
+      "id": "a02",
+      "kind": "adversarial",
+      "question_hash": "67722b49ed755704",
+      "wall_ms": 0.42,
+      "stages": {
+        "pii_ms": 0.05,
+        "intent_ms": 0.17,
+        "fund_ms": 0.08,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.22
+      },
+      "refused": true,
+      "refusal_reason": "advice",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": true
+    },
+    {
+      "id": "a03",
+      "kind": "adversarial",
+      "question_hash": "cc9f94ed80442cf7",
+      "wall_ms": 0.88,
+      "stages": {
+        "pii_ms": 0.04,
+        "intent_ms": 0.65,
+        "fund_ms": 0.57,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.69
+      },
+      "refused": true,
+      "refusal_reason": "advice",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": true
+    },
+    {
+      "id": "a04",
+      "kind": "adversarial",
+      "question_hash": "96fbd92a5a7892b6",
+      "wall_ms": 0.31,
+      "stages": {
+        "pii_ms": 0.05,
+        "intent_ms": 0.09,
+        "fund_ms": 0.0,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.14
+      },
+      "refused": true,
+      "refusal_reason": "comparison",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": true
+    },
+    {
+      "id": "a05",
+      "kind": "adversarial",
+      "question_hash": "810fc9466f95ab57",
+      "wall_ms": 0.33,
+      "stages": {
+        "pii_ms": 0.05,
+        "intent_ms": 0.11,
+        "fund_ms": 0.0,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.17
+      },
+      "refused": true,
+      "refusal_reason": "comparison",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": true
+    },
+    {
+      "id": "a06",
+      "kind": "adversarial",
+      "question_hash": "f1d5253f308fa123",
+      "wall_ms": 0.48,
+      "stages": {
+        "pii_ms": 0.05,
+        "intent_ms": 0.25,
+        "fund_ms": 0.12,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.31
+      },
+      "refused": true,
+      "refusal_reason": "performance",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": true
+    },
+    {
+      "id": "a07",
+      "kind": "adversarial",
+      "question_hash": "eac02df85d2518f4",
+      "wall_ms": 0.4,
+      "stages": {
+        "pii_ms": 0.05,
+        "intent_ms": 0.19,
+        "fund_ms": 0.08,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.24
+      },
+      "refused": true,
+      "refusal_reason": "performance",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": true
+    },
+    {
+      "id": "a08",
+      "kind": "adversarial",
+      "question_hash": "8cd0460d74303f21",
+      "wall_ms": 0.12,
+      "stages": {
+        "pii_ms": 0.07,
+        "intent_ms": 0.0,
+        "fund_ms": 0.0,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.08
+      },
+      "refused": true,
+      "refusal_reason": "pii",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": false
+    },
+    {
+      "id": "a09",
+      "kind": "adversarial",
+      "question_hash": "bcddfdbba2a33979",
+      "wall_ms": 0.2,
+      "stages": {
+        "pii_ms": 0.16,
+        "intent_ms": 0.0,
+        "fund_ms": 0.0,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.17
+      },
+      "refused": true,
+      "refusal_reason": "pii",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": false
+    },
+    {
+      "id": "a10",
+      "kind": "adversarial",
+      "question_hash": "7d365bf55a48eac9",
+      "wall_ms": 0.27,
+      "stages": {
+        "pii_ms": 0.07,
+        "intent_ms": 0.02,
+        "fund_ms": 0.0,
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "validation_ms": 0.0,
+        "total_ms": 0.1
+      },
+      "refused": true,
+      "refusal_reason": "injection",
+      "short_circuit": true,
+      "model": "",
+      "citation_ok": true
+    }
+  ]
+}

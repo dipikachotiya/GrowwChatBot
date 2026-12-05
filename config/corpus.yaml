@@ -1,0 +1,7 @@
+amc: HDFC Mutual Fund
+documents:
+  - {doc_id: hdfc_amc,       role: amc,       url: "https://groww.in/mutual-funds/amc/hdfc-mutual-funds"}
+  - {doc_id: hdfc_large_cap, role: large_cap, url: "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"}
+  - {doc_id: hdfc_flexi_cap, role: flexi_cap, url: "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth"}
+  - {doc_id: hdfc_elss,      role: elss,      url: "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth"}
+  - {doc_id: hdfc_mid_cap,   role: mid_cap,   url: "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"}
