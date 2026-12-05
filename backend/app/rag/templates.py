@@ -49,6 +49,18 @@ TEMPLATE_BODIES: dict[str, str] = {
         "I cover five HDFC Mutual Fund pages: Large Cap, Flexi Cap, ELSS Tax "
         "Saver, Mid Cap, and the HDFC Mutual Fund overview."
     ),
+    "greeting": (
+        "Hi! Welcome to Groww. I'm your AI assistant for HDFC Mutual Funds. "
+        "How can I help you today?"
+    ),
+    "capabilities": (
+        "I can answer factual questions about HDFC Mutual Fund schemes, "
+        "including expense ratios, exit loads, minimum SIPs, lock-in periods, "
+        "riskometers and benchmarks. I cover five Groww pages: Large Cap, "
+        "Flexi Cap, ELSS Tax Saver, Mid Cap, and the HDFC Mutual Fund overview."
+    ),
+    "thanks": "You're welcome. Let me know if you need any HDFC scheme details.",
+    "goodbye": "Goodbye. Thank you for using Groww.",
 }
 
 REFUSED_REASONS = {
@@ -62,6 +74,10 @@ REFUSED_REASONS = {
 _NO_CITATION_REASONS = {
     RefusalReason.pii.value,
     RefusalReason.error.value,
+    "greeting",
+    "capabilities",
+    "thanks",
+    "goodbye",
 }
 
 

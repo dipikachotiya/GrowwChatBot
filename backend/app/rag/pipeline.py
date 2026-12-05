@@ -13,6 +13,7 @@ from typing import Sequence
 
 from app.config import DISPLAY_NAMES, settings
 from app.errors import GenerationError, RetrievalError
+from app.guardrails.conversation import detect_conversation_kind
 from app.guardrails.intent import (
     classify_intent,
     detect_advice,
@@ -86,6 +87,7 @@ def _template_response(
     *,
     stages: dict[str, float],
     retrieval: Sequence[RetrievalHit] = (),
+    model: str = "",
 ) -> ChatResponse:
     citation = citation_for_slug(template.citation_slug)
     return ChatResponse(
@@ -96,7 +98,7 @@ def _template_response(
         citation=citation,
         retrieval=list(retrieval),
         stages=dict(stages),
-        model="",
+        model=model,
     )
 
 
@@ -243,6 +245,22 @@ async def process(request: ChatRequest, *, offline: bool = False) -> ChatRespons
             request_id,
             get_template(RefusalReason.injection),
             stages=stages,
+        )
+
+    # 2b. Conversational layer — greetings, thanks, goodbyes and capability
+    # questions short-circuit here, before intent gates and retrieval. PII
+    # and injection above still win; the matcher is full-message only, so a
+    # greeting attached to a real question still reaches retrieval below.
+    conversation = detect_conversation_kind(message)
+    if conversation is not None:
+        log.info("conversational", request_id=request_id, kind=conversation)
+        _stage(stages, "intent_ms", intent_started)
+        stages["total_ms"] = round((time.perf_counter() - total_started) * 1000.0, 2)
+        return _template_response(
+            request_id,
+            get_template(conversation),
+            stages=stages,
+            model="conversational",
         )
 
     mentions = find_fund_mentions(message)

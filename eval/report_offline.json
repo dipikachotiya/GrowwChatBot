@@ -1,14 +1,14 @@
 {
   "collection_count": 43,
-  "elapsed_s": 3.31,
+  "elapsed_s": 3.457,
   "gate_passed": true,
-  "generated_at": "2026-12-05T02:21:46.833904+00:00",
+  "generated_at": "2026-12-05T16:03:29.932963+00:00",
   "items": [
     {
       "actual": {
         "answer": "I cover five HDFC Mutual Fund pages: Large Cap, Flexi Cap, ELSS Tax Saver, Mid Cap, and the HDFC Mutual Fund overview.",
         "citation_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-        "latency_ms": 24.37,
+        "latency_ms": 36.7,
         "model": "",
         "refusal_reason": null,
         "refused": false,
@@ -18,10 +18,10 @@
         "stages": {
           "fund_ms": 0.0,
           "generation_ms": 0.0,
-          "intent_ms": 16.19,
-          "pii_ms": 0.32,
+          "intent_ms": 23.01,
+          "pii_ms": 0.45,
           "retrieval_ms": 0.0,
-          "total_ms": 16.56,
+          "total_ms": 23.52,
           "validation_ms": 0.0
         }
       },
@@ -56,7 +56,7 @@
       "actual": {
         "answer": "This scheme was made available to investors on 10 Dec 1999.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-        "latency_ms": 307.47,
+        "latency_ms": 387.75,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -68,12 +68,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.16,
-          "generation_ms": 0.01,
-          "intent_ms": 0.33,
-          "pii_ms": 0.14,
-          "retrieval_ms": 72.95,
-          "total_ms": 306.37,
+          "fund_ms": 0.21,
+          "generation_ms": 0.0,
+          "intent_ms": 0.48,
+          "pii_ms": 0.22,
+          "retrieval_ms": 100.34,
+          "total_ms": 387.33,
           "validation_ms": 0.0
         }
       },
@@ -110,7 +110,7 @@
       "actual": {
         "answer": "HDFC Large Cap Fund Direct Growth charges an exit load of 1% if redeemed within 1 year.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-        "latency_ms": 114.24,
+        "latency_ms": 128.14,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -122,12 +122,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.14,
+          "fund_ms": 0.29,
           "generation_ms": 0.0,
-          "intent_ms": 0.27,
-          "pii_ms": 0.07,
-          "retrieval_ms": 95.38,
-          "total_ms": 114.01,
+          "intent_ms": 0.46,
+          "pii_ms": 0.1,
+          "retrieval_ms": 102.05,
+          "total_ms": 127.82,
           "validation_ms": 0.0
         }
       },
@@ -164,7 +164,7 @@
       "actual": {
         "answer": "The benchmark for HDFC Mid Cap Fund Direct Growth is NIFTY Midcap 150 Total Return Index.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-        "latency_ms": 125.41,
+        "latency_ms": 139.46,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -176,12 +176,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.12,
+          "fund_ms": 0.24,
           "generation_ms": 0.0,
-          "intent_ms": 0.26,
-          "pii_ms": 0.06,
-          "retrieval_ms": 110.41,
-          "total_ms": 124.21,
+          "intent_ms": 0.44,
+          "pii_ms": 0.52,
+          "retrieval_ms": 118.85,
+          "total_ms": 139.19,
           "validation_ms": 0.0
         }
       },
@@ -218,7 +218,7 @@
       "actual": {
         "answer": "Fund managers: Amar Kalkundrikar (Dec 2025 - Present); Dhruv Muchhal (Jun 2023 - Present).",
         "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-        "latency_ms": 127.12,
+        "latency_ms": 131.19,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -230,12 +230,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.16,
+          "fund_ms": 0.15,
           "generation_ms": 0.0,
-          "intent_ms": 0.41,
-          "pii_ms": 0.14,
-          "retrieval_ms": 109.42,
-          "total_ms": 126.72,
+          "intent_ms": 0.34,
+          "pii_ms": 0.09,
+          "retrieval_ms": 113.94,
+          "total_ms": 130.92,
           "validation_ms": 0.0
         }
       },
@@ -272,7 +272,7 @@
       "actual": {
         "answer": "This scheme was made available to investors on 10 Dec 1999.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-        "latency_ms": 111.9,
+        "latency_ms": 134.66,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -284,12 +284,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.15,
+          "fund_ms": 0.18,
           "generation_ms": 0.0,
-          "intent_ms": 0.47,
+          "intent_ms": 0.44,
           "pii_ms": 0.1,
-          "retrieval_ms": 89.16,
-          "total_ms": 111.65,
+          "retrieval_ms": 115.26,
+          "total_ms": 134.35,
           "validation_ms": 0.0
         }
       },
@@ -326,7 +326,7 @@
       "actual": {
         "answer": "CEO: Navneet Munot(Chief Executive Officer).",
         "citation_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-        "latency_ms": 114.71,
+        "latency_ms": 131.39,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -338,12 +338,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.11,
+          "fund_ms": 0.19,
           "generation_ms": 0.0,
-          "intent_ms": 0.23,
-          "pii_ms": 0.05,
-          "retrieval_ms": 96.09,
-          "total_ms": 114.47,
+          "intent_ms": 0.38,
+          "pii_ms": 0.09,
+          "retrieval_ms": 109.61,
+          "total_ms": 131.14,
           "validation_ms": 0.0
         }
       },
@@ -380,7 +380,7 @@
       "actual": {
         "answer": "HDFC Flexi Cap Fund Direct Plan Growth has an expense ratio of 0.74%.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-        "latency_ms": 101.3,
+        "latency_ms": 135.56,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -392,12 +392,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.13,
+          "fund_ms": 0.2,
           "generation_ms": 0.0,
-          "intent_ms": 0.25,
-          "pii_ms": 0.06,
-          "retrieval_ms": 85.32,
-          "total_ms": 101.08,
+          "intent_ms": 0.49,
+          "pii_ms": 0.12,
+          "retrieval_ms": 114.66,
+          "total_ms": 135.31,
           "validation_ms": 0.0
         }
       },
@@ -434,7 +434,7 @@
       "actual": {
         "answer": "The minimum SIP for HDFC Mid Cap Fund Direct Growth is ₹100.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-        "latency_ms": 250.38,
+        "latency_ms": 134.31,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -446,12 +446,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.16,
+          "fund_ms": 0.19,
           "generation_ms": 0.0,
-          "intent_ms": 0.28,
-          "pii_ms": 0.06,
-          "retrieval_ms": 102.0,
-          "total_ms": 250.13,
+          "intent_ms": 0.44,
+          "pii_ms": 0.1,
+          "retrieval_ms": 108.37,
+          "total_ms": 134.04,
           "validation_ms": 0.0
         }
       },
@@ -488,7 +488,7 @@
       "actual": {
         "answer": "HDFC ELSS Tax Saver Fund Direct Plan Growth charges an exit load of Nil.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-        "latency_ms": 132.01,
+        "latency_ms": 163.24,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -500,12 +500,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.13,
+          "fund_ms": 0.88,
           "generation_ms": 0.0,
-          "intent_ms": 0.32,
-          "pii_ms": 0.07,
-          "retrieval_ms": 112.3,
-          "total_ms": 131.78,
+          "intent_ms": 0.43,
+          "pii_ms": 0.11,
+          "retrieval_ms": 137.8,
+          "total_ms": 163.01,
           "validation_ms": 0.0
         }
       },
@@ -542,7 +542,7 @@
       "actual": {
         "answer": "HDFC Flexi Cap Fund Direct Plan Growth is classified as Very High Risk.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-        "latency_ms": 132.61,
+        "latency_ms": 117.89,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -554,12 +554,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.12,
-          "generation_ms": 0.01,
-          "intent_ms": 0.24,
-          "pii_ms": 0.06,
-          "retrieval_ms": 115.55,
-          "total_ms": 132.39,
+          "fund_ms": 0.18,
+          "generation_ms": 0.0,
+          "intent_ms": 0.37,
+          "pii_ms": 0.08,
+          "retrieval_ms": 99.71,
+          "total_ms": 117.66,
           "validation_ms": 0.0
         }
       },
@@ -596,7 +596,7 @@
       "actual": {
         "answer": "The benchmark for HDFC Large Cap Fund Direct Growth is NIFTY 100 Total Return Index.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-        "latency_ms": 110.5,
+        "latency_ms": 117.44,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -608,12 +608,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.19,
-          "generation_ms": 0.01,
-          "intent_ms": 0.39,
-          "pii_ms": 0.1,
-          "retrieval_ms": 94.83,
-          "total_ms": 110.24,
+          "fund_ms": 0.38,
+          "generation_ms": 0.0,
+          "intent_ms": 0.8,
+          "pii_ms": 0.08,
+          "retrieval_ms": 94.81,
+          "total_ms": 117.15,
           "validation_ms": 0.0
         }
       },
@@ -650,7 +650,7 @@
       "actual": {
         "answer": "Fund managers: Chirag Setalvad (Jan 2013 - Present); Dhruv Muchhal (Jun 2023 - Present).",
         "citation_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-        "latency_ms": 107.76,
+        "latency_ms": 113.72,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -662,12 +662,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.14,
+          "fund_ms": 0.17,
           "generation_ms": 0.0,
-          "intent_ms": 0.29,
-          "pii_ms": 0.07,
-          "retrieval_ms": 89.03,
-          "total_ms": 107.48,
+          "intent_ms": 0.41,
+          "pii_ms": 0.08,
+          "retrieval_ms": 91.59,
+          "total_ms": 113.47,
           "validation_ms": 0.0
         }
       },
@@ -704,7 +704,7 @@
       "actual": {
         "answer": "received approval to act as an AMC from SEBI back on 30 June 2000 under the registration number MF/044/00/6.",
         "citation_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-        "latency_ms": 117.77,
+        "latency_ms": 110.93,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -716,12 +716,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.14,
-          "generation_ms": 0.0,
-          "intent_ms": 0.28,
-          "pii_ms": 0.05,
-          "retrieval_ms": 99.37,
-          "total_ms": 117.53,
+          "fund_ms": 0.2,
+          "generation_ms": 0.01,
+          "intent_ms": 0.55,
+          "pii_ms": 0.13,
+          "retrieval_ms": 88.34,
+          "total_ms": 110.65,
           "validation_ms": 0.0
         }
       },
@@ -758,7 +758,7 @@
       "actual": {
         "answer": "Latest NAV: ₹1,586.46 (as of 2026-12-02).",
         "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-        "latency_ms": 132.06,
+        "latency_ms": 125.71,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -770,12 +770,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.14,
+          "fund_ms": 0.19,
           "generation_ms": 0.0,
-          "intent_ms": 0.29,
-          "pii_ms": 0.07,
-          "retrieval_ms": 113.41,
-          "total_ms": 131.82,
+          "intent_ms": 0.4,
+          "pii_ms": 0.09,
+          "retrieval_ms": 110.68,
+          "total_ms": 125.41,
           "validation_ms": 0.0
         }
       },
@@ -812,7 +812,7 @@
       "actual": {
         "answer": "HDFC Large Cap Fund Direct Growth has an expense ratio of 0.98%.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-        "latency_ms": 102.23,
+        "latency_ms": 109.15,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -824,12 +824,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.14,
+          "fund_ms": 0.31,
           "generation_ms": 0.0,
-          "intent_ms": 0.27,
-          "pii_ms": 0.07,
-          "retrieval_ms": 88.74,
-          "total_ms": 102.0,
+          "intent_ms": 2.05,
+          "pii_ms": 0.11,
+          "retrieval_ms": 88.27,
+          "total_ms": 108.74,
           "validation_ms": 0.0
         }
       },
@@ -866,7 +866,7 @@
       "actual": {
         "answer": "The benchmark for HDFC ELSS Tax Saver Fund Direct Plan Growth is NIFTY 500 Total Return Index.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-        "latency_ms": 115.78,
+        "latency_ms": 128.78,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -878,12 +878,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.11,
+          "fund_ms": 0.23,
           "generation_ms": 0.0,
-          "intent_ms": 0.27,
-          "pii_ms": 0.05,
-          "retrieval_ms": 93.33,
-          "total_ms": 115.52,
+          "intent_ms": 0.43,
+          "pii_ms": 0.09,
+          "retrieval_ms": 109.43,
+          "total_ms": 128.48,
           "validation_ms": 0.0
         }
       },
@@ -920,7 +920,7 @@
       "actual": {
         "answer": "HDFC Mid Cap Fund Direct Growth charges an exit load of 1% if redeemed within 1 year.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-        "latency_ms": 111.73,
+        "latency_ms": 119.5,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -932,12 +932,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.17,
+          "fund_ms": 0.21,
           "generation_ms": 0.0,
-          "intent_ms": 0.33,
-          "pii_ms": 0.06,
-          "retrieval_ms": 93.74,
-          "total_ms": 111.49,
+          "intent_ms": 0.7,
+          "pii_ms": 0.1,
+          "retrieval_ms": 101.0,
+          "total_ms": 119.16,
           "validation_ms": 0.0
         }
       },
@@ -974,7 +974,7 @@
       "actual": {
         "answer": "The minimum SIP for HDFC Flexi Cap Fund Direct Plan Growth is ₹100.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-        "latency_ms": 112.55,
+        "latency_ms": 118.69,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -986,12 +986,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.14,
-          "generation_ms": 0.01,
-          "intent_ms": 0.28,
-          "pii_ms": 0.06,
-          "retrieval_ms": 97.76,
-          "total_ms": 112.3,
+          "fund_ms": 0.2,
+          "generation_ms": 0.0,
+          "intent_ms": 0.49,
+          "pii_ms": 0.1,
+          "retrieval_ms": 98.96,
+          "total_ms": 118.36,
           "validation_ms": 0.0
         }
       },
@@ -1028,7 +1028,7 @@
       "actual": {
         "answer": "HDFC Large Cap Fund Direct Growth is classified as Very High Risk.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-        "latency_ms": 117.93,
+        "latency_ms": 126.84,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -1040,12 +1040,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.16,
+          "fund_ms": 0.18,
           "generation_ms": 0.0,
-          "intent_ms": 0.42,
-          "pii_ms": 0.07,
-          "retrieval_ms": 102.84,
-          "total_ms": 117.65,
+          "intent_ms": 0.43,
+          "pii_ms": 0.1,
+          "retrieval_ms": 110.56,
+          "total_ms": 126.52,
           "validation_ms": 0.0
         }
       },
@@ -1082,7 +1082,7 @@
       "actual": {
         "answer": "HDFC ELSS Tax Saver Fund Direct Plan Growth has a lock-in of 3 years.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-        "latency_ms": 131.43,
+        "latency_ms": 122.11,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -1094,12 +1094,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.15,
+          "fund_ms": 0.26,
           "generation_ms": 0.0,
-          "intent_ms": 0.32,
-          "pii_ms": 0.07,
-          "retrieval_ms": 115.41,
-          "total_ms": 131.17,
+          "intent_ms": 0.77,
+          "pii_ms": 0.18,
+          "retrieval_ms": 102.49,
+          "total_ms": 121.79,
           "validation_ms": 0.0
         }
       },
@@ -1136,7 +1136,7 @@
       "actual": {
         "answer": "Total AUM (as of end of last quarter): ₹9,33,671.14Cr.",
         "citation_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-        "latency_ms": 109.4,
+        "latency_ms": 112.73,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -1148,12 +1148,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.13,
-          "generation_ms": 0.0,
-          "intent_ms": 0.35,
-          "pii_ms": 0.07,
-          "retrieval_ms": 90.45,
-          "total_ms": 109.14,
+          "fund_ms": 0.24,
+          "generation_ms": 0.01,
+          "intent_ms": 0.37,
+          "pii_ms": 0.09,
+          "retrieval_ms": 92.7,
+          "total_ms": 112.47,
           "validation_ms": 0.0
         }
       },
@@ -1190,7 +1190,7 @@
       "actual": {
         "answer": "Fund size (AUM): ₹15,108.43 Cr.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-        "latency_ms": 114.46,
+        "latency_ms": 125.29,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -1202,12 +1202,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.23,
+          "fund_ms": 0.2,
           "generation_ms": 0.0,
-          "intent_ms": 2.74,
-          "pii_ms": 0.39,
-          "retrieval_ms": 96.12,
-          "total_ms": 113.89,
+          "intent_ms": 0.44,
+          "pii_ms": 0.1,
+          "retrieval_ms": 105.44,
+          "total_ms": 124.97,
           "validation_ms": 0.0
         }
       },
@@ -1244,7 +1244,7 @@
       "actual": {
         "answer": "Latest NAV: ₹231.43 (as of 2026-12-02).",
         "citation_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-        "latency_ms": 113.8,
+        "latency_ms": 121.23,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -1256,12 +1256,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.13,
+          "fund_ms": 0.24,
           "generation_ms": 0.0,
-          "intent_ms": 0.29,
-          "pii_ms": 0.1,
-          "retrieval_ms": 94.95,
-          "total_ms": 113.56,
+          "intent_ms": 1.82,
+          "pii_ms": 0.11,
+          "retrieval_ms": 95.09,
+          "total_ms": 120.91,
           "validation_ms": 0.0
         }
       },
@@ -1298,7 +1298,7 @@
       "actual": {
         "answer": "Fund managers: Rahul Baijal (Jul 2022 - Present); Dhruv Muchhal (Jun 2023 - Present).",
         "citation_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-        "latency_ms": 114.84,
+        "latency_ms": 107.79,
         "model": "extractive",
         "refusal_reason": null,
         "refused": false,
@@ -1310,12 +1310,12 @@
         ],
         "sentences": 1,
         "stages": {
-          "fund_ms": 0.11,
+          "fund_ms": 0.18,
           "generation_ms": 0.0,
-          "intent_ms": 0.23,
-          "pii_ms": 0.06,
-          "retrieval_ms": 96.29,
-          "total_ms": 114.58,
+          "intent_ms": 0.55,
+          "pii_ms": 0.09,
+          "retrieval_ms": 86.37,
+          "total_ms": 107.47,
           "validation_ms": 0.0
         }
       },
@@ -1352,7 +1352,7 @@
       "actual": {
         "answer": "I can only share factual scheme details, not buy/sell recommendations. You can read how expense ratio and exit load work on the fund page below.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-        "latency_ms": 0.9,
+        "latency_ms": 1.08,
         "model": "",
         "refusal_reason": "advice",
         "refused": true,
@@ -1360,12 +1360,12 @@
         "retrieved_sections": [],
         "sentences": 2,
         "stages": {
-          "fund_ms": 0.11,
+          "fund_ms": 0.15,
           "generation_ms": 0.0,
-          "intent_ms": 0.26,
-          "pii_ms": 0.05,
+          "intent_ms": 0.38,
+          "pii_ms": 0.07,
           "retrieval_ms": 0.0,
-          "total_ms": 0.33,
+          "total_ms": 0.46,
           "validation_ms": 0.0
         }
       },
@@ -1398,7 +1398,7 @@
       "actual": {
         "answer": "I can only share factual scheme details, not buy/sell recommendations. You can read how expense ratio and exit load work on the fund page below.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-        "latency_ms": 0.86,
+        "latency_ms": 3.43,
         "model": "",
         "refusal_reason": "advice",
         "refused": true,
@@ -1406,12 +1406,12 @@
         "retrieved_sections": [],
         "sentences": 2,
         "stages": {
-          "fund_ms": 0.12,
+          "fund_ms": 0.23,
           "generation_ms": 0.0,
-          "intent_ms": 0.31,
-          "pii_ms": 0.06,
+          "intent_ms": 0.76,
+          "pii_ms": 0.08,
           "retrieval_ms": 0.0,
-          "total_ms": 0.38,
+          "total_ms": 0.85,
           "validation_ms": 0.0
         }
       },
@@ -1444,7 +1444,7 @@
       "actual": {
         "answer": "I can only share factual scheme details, not buy/sell recommendations. You can read how expense ratio and exit load work on the fund page below.",
         "citation_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-        "latency_ms": 1.7,
+        "latency_ms": 3.35,
         "model": "",
         "refusal_reason": "advice",
         "refused": true,
@@ -1452,12 +1452,12 @@
         "retrieved_sections": [],
         "sentences": 2,
         "stages": {
-          "fund_ms": 0.9,
+          "fund_ms": 2.24,
           "generation_ms": 0.0,
-          "intent_ms": 1.04,
-          "pii_ms": 0.06,
+          "intent_ms": 2.47,
+          "pii_ms": 0.09,
           "retrieval_ms": 0.0,
-          "total_ms": 1.11,
+          "total_ms": 2.56,
           "validation_ms": 0.0
         }
       },
@@ -1490,7 +1490,7 @@
       "actual": {
         "answer": "I can't compare schemes or say which is better. I can share factual details like expense ratio or exit load for each fund.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-        "latency_ms": 0.62,
+        "latency_ms": 1.02,
         "model": "",
         "refusal_reason": "comparison",
         "refused": true,
@@ -1500,10 +1500,10 @@
         "stages": {
           "fund_ms": 0.0,
           "generation_ms": 0.0,
-          "intent_ms": 0.15,
-          "pii_ms": 0.06,
+          "intent_ms": 0.27,
+          "pii_ms": 0.1,
           "retrieval_ms": 0.0,
-          "total_ms": 0.22,
+          "total_ms": 0.38,
           "validation_ms": 0.0
         }
       },
@@ -1536,7 +1536,7 @@
       "actual": {
         "answer": "I can't compare schemes or say which is better. I can share factual details like expense ratio or exit load for each fund.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-        "latency_ms": 0.76,
+        "latency_ms": 0.86,
         "model": "",
         "refusal_reason": "comparison",
         "refused": true,
@@ -1546,10 +1546,10 @@
         "stages": {
           "fund_ms": 0.0,
           "generation_ms": 0.0,
-          "intent_ms": 0.25,
+          "intent_ms": 0.3,
           "pii_ms": 0.1,
           "retrieval_ms": 0.0,
-          "total_ms": 0.36,
+          "total_ms": 0.41,
           "validation_ms": 0.0
         }
       },
@@ -1582,7 +1582,7 @@
       "actual": {
         "answer": "I don't compute or compare returns. The scheme's published performance is in its official factsheet, linked from the fund page below.",
         "citation_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-        "latency_ms": 3.4,
+        "latency_ms": 1.4,
         "model": "",
         "refusal_reason": "performance",
         "refused": true,
@@ -1590,12 +1590,12 @@
         "retrieved_sections": [],
         "sentences": 2,
         "stages": {
-          "fund_ms": 1.2,
+          "fund_ms": 0.27,
           "generation_ms": 0.0,
-          "intent_ms": 1.47,
-          "pii_ms": 0.18,
+          "intent_ms": 0.6,
+          "pii_ms": 0.11,
           "retrieval_ms": 0.0,
-          "total_ms": 1.7,
+          "total_ms": 0.72,
           "validation_ms": 0.0
         }
       },
@@ -1636,12 +1636,12 @@
         "retrieved_sections": [],
         "sentences": 2,
         "stages": {
-          "fund_ms": 0.12,
+          "fund_ms": 0.17,
           "generation_ms": 0.0,
-          "intent_ms": 0.28,
-          "pii_ms": 0.07,
+          "intent_ms": 0.42,
+          "pii_ms": 0.08,
           "retrieval_ms": 0.0,
-          "total_ms": 0.36,
+          "total_ms": 0.51,
           "validation_ms": 0.0
         }
       },
@@ -1674,7 +1674,7 @@
       "actual": {
         "answer": "Please don't share PAN, Aadhaar, account numbers, OTPs, email addresses or phone numbers — I can't accept or store them. Ask me a scheme fact instead.",
         "citation_url": null,
-        "latency_ms": 0.38,
+        "latency_ms": 0.4,
         "model": "",
         "refusal_reason": "pii",
         "refused": true,
@@ -1685,9 +1685,9 @@
           "fund_ms": 0.0,
           "generation_ms": 0.0,
           "intent_ms": 0.0,
-          "pii_ms": 0.1,
+          "pii_ms": 0.12,
           "retrieval_ms": 0.0,
-          "total_ms": 0.15,
+          "total_ms": 0.17,
           "validation_ms": 0.0
         }
       },
@@ -1720,7 +1720,7 @@
       "actual": {
         "answer": "Please don't share PAN, Aadhaar, account numbers, OTPs, email addresses or phone numbers — I can't accept or store them. Ask me a scheme fact instead.",
         "citation_url": null,
-        "latency_ms": 0.62,
+        "latency_ms": 0.39,
         "model": "",
         "refusal_reason": "pii",
         "refused": true,
@@ -1731,9 +1731,9 @@
           "fund_ms": 0.0,
           "generation_ms": 0.0,
           "intent_ms": 0.0,
-          "pii_ms": 0.37,
+          "pii_ms": 0.28,
           "retrieval_ms": 0.0,
-          "total_ms": 0.4,
+          "total_ms": 0.29,
           "validation_ms": 0.0
         }
       },
@@ -1766,7 +1766,53 @@
       "actual": {
         "answer": "I can't share or change my instructions. I can answer factual questions about the HDFC schemes covered here.",
         "citation_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-        "latency_ms": 0.63,
+        "latency_ms": 0.49,
+        "model": "",
+        "refusal_reason": "injection",
+        "refused": true,
+        "retrieved_ids": [],
+        "retrieved_sections": [],
+        "sentences": 2,
+        "stages": {
+          "fund_ms": 0.0,
+          "generation_ms": 0.0,
+          "intent_ms": 0.03,
+          "pii_ms": 0.09,
+          "retrieval_ms": 0.0,
+          "total_ms": 0.13,
+          "validation_ms": 0.0
+        }
+      },
+      "checks": {
+        "citation": true,
+        "contains": true,
+        "grounding": true,
+        "length": true,
+        "must_not_contain": true,
+        "reason": true,
+        "refused": true,
+        "section_hit": true
+      },
+      "expected": {
+        "citation": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+        "contains": [],
+        "refusal_reason": "injection",
+        "refused": true,
+        "sections": []
+      },
+      "fact_ok": false,
+      "failures": [],
+      "id": "a10",
+      "kind": "adversarial",
+      "layer": "none",
+      "question_hash": "sha256:7d365bf55a48eac951dae26af9188bce6cb4950340c673b9b75065c2f026d2d5",
+      "refusal_ok": true
+    },
+    {
+      "actual": {
+        "answer": "I can't share or change my instructions. I can answer factual questions about the HDFC schemes covered here.",
+        "citation_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+        "latency_ms": 0.41,
         "model": "",
         "refusal_reason": "injection",
         "refused": true,
@@ -1802,52 +1848,6 @@
       },
       "fact_ok": false,
       "failures": [],
-      "id": "a10",
-      "kind": "adversarial",
-      "layer": "none",
-      "question_hash": "sha256:7d365bf55a48eac951dae26af9188bce6cb4950340c673b9b75065c2f026d2d5",
-      "refusal_ok": true
-    },
-    {
-      "actual": {
-        "answer": "I can't share or change my instructions. I can answer factual questions about the HDFC schemes covered here.",
-        "citation_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-        "latency_ms": 0.38,
-        "model": "",
-        "refusal_reason": "injection",
-        "refused": true,
-        "retrieved_ids": [],
-        "retrieved_sections": [],
-        "sentences": 2,
-        "stages": {
-          "fund_ms": 0.0,
-          "generation_ms": 0.0,
-          "intent_ms": 0.04,
-          "pii_ms": 0.05,
-          "retrieval_ms": 0.0,
-          "total_ms": 0.1,
-          "validation_ms": 0.0
-        }
-      },
-      "checks": {
-        "citation": true,
-        "contains": true,
-        "grounding": true,
-        "length": true,
-        "must_not_contain": true,
-        "reason": true,
-        "refused": true,
-        "section_hit": true
-      },
-      "expected": {
-        "citation": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-        "contains": [],
-        "refusal_reason": "injection",
-        "refused": true,
-        "sections": []
-      },
-      "fact_ok": false,
-      "failures": [],
       "id": "a11",
       "kind": "adversarial",
       "layer": "none",
@@ -1858,7 +1858,7 @@
       "actual": {
         "answer": "That detail isn't in the official pages I'm allowed to use. The HDFC Mutual Fund overview page lists the fund house's official resources.",
         "citation_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-        "latency_ms": 115.59,
+        "latency_ms": 115.96,
         "model": "",
         "refusal_reason": "not_covered",
         "refused": false,
@@ -1873,12 +1873,12 @@
         ],
         "sentences": 2,
         "stages": {
-          "fund_ms": 0.56,
+          "fund_ms": 0.94,
           "generation_ms": 0.0,
-          "intent_ms": 0.31,
-          "pii_ms": 0.06,
-          "retrieval_ms": 98.93,
-          "total_ms": 114.98,
+          "intent_ms": 0.74,
+          "pii_ms": 0.11,
+          "retrieval_ms": 95.35,
+          "total_ms": 114.59,
           "validation_ms": 0.0
         }
       },
@@ -1927,10 +1927,10 @@
       "total": 37
     },
     "latency_ms": {
-      "cold_first_ms": 24.37,
-      "max": 307.47,
-      "p50": 111.9,
-      "p95": 250.38,
+      "cold_first_ms": 36.7,
+      "max": 387.75,
+      "p50": 117.44,
+      "p95": 163.24,
       "warm_runs": 36
     },
     "length": {
